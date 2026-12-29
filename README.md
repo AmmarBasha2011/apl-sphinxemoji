@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة sphinxemoji للغة APL
 
 مكتبة sphinxemoji للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinxemoji`.
